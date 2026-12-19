@@ -1,5 +1,6 @@
 ## Hi there 👋
-This is Zhouheng, a Software Engineering student at University of California, Irvine and an incoming student at Carnegie Mellon University.
+Hi, I'm Zhouheng! I'm currently pursuing a Master's degree in Software Engineering at Carnegie Mellon University, after earning my Bachelor's degree in Software Engineering from UC Irvine.
+
 ## 📊 GitHub Stats
 
 ![Top Langs](https://github-readme-stats-kappa-navy-11.vercel.app/api/top-langs/?username=zhouheng0118&layout=compact&langs_count=10&cache_seconds=21600&v=1)
